@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T08:30:53.160Z",
+  "checkedAt": "2026-11-30T22:39:35.290Z",
   "menus": [
     {
       "id": "matverkstan",
@@ -27,15 +27,15 @@
         ]
       ],
       "weekly": [],
-      "checkedAt": "2026-11-30T08:30:53.160Z",
-      "attemptedAt": "2026-11-30T08:30:53.160Z",
+      "checkedAt": "2026-11-30T22:39:35.290Z",
+      "attemptedAt": "2026-11-30T22:39:35.290Z",
       "weekStart": "2026-11-30",
       "fetchFailed": false,
       "price": {
         "amount": 115,
         "note": "Pensionär 105 kr"
       },
-      "priceCheckedAt": "2026-11-30T08:30:53.160Z",
+      "priceCheckedAt": "2026-11-30T22:39:35.290Z",
       "priceFetchFailed": false
     },
     {
@@ -65,14 +65,14 @@
         ]
       ],
       "weekly": [],
-      "checkedAt": "2026-11-30T08:30:53.160Z",
-      "attemptedAt": "2026-11-30T08:30:53.160Z",
+      "checkedAt": "2026-11-30T22:39:35.290Z",
+      "attemptedAt": "2026-11-30T22:39:35.290Z",
       "weekStart": "2026-11-30",
       "fetchFailed": false,
       "price": {
         "amount": 120
       },
-      "priceCheckedAt": "2026-11-30T08:30:53.160Z",
+      "priceCheckedAt": "2026-11-30T22:39:35.290Z",
       "priceFetchFailed": false
     },
     {
@@ -112,15 +112,15 @@
         "Pelles Gyrotallrik 159 kr",
         "Kockens lövbiff med pommes och persiljesmör 189 kr"
       ],
-      "checkedAt": "2026-11-30T08:30:53.160Z",
-      "attemptedAt": "2026-11-30T08:30:53.160Z",
+      "checkedAt": "2026-11-30T22:39:35.290Z",
+      "attemptedAt": "2026-11-30T22:39:35.290Z",
       "weekStart": "2026-11-30",
       "fetchFailed": false,
       "price": {
         "amount": 125,
         "note": "Avhämtning 110 kr · senior 115 kr"
       },
-      "priceCheckedAt": "2026-11-30T08:30:53.160Z",
+      "priceCheckedAt": "2026-11-30T22:39:35.290Z",
       "priceFetchFailed": false
     },
     {
@@ -134,7 +134,8 @@
         [
           "Raggmunk eller bruna bönor med fläsk",
           "Stekt fläsk med löksås",
-          "Kycklinggryta med curry och ris"
+          "Kycklinggryta med curry och ris",
+          "Dagens extra: Lasagne"
         ],
         [
           "Stekt falukorv med stekt ägg och stekt potatis",
@@ -155,15 +156,15 @@
         "Veckans pasta: Krämig pasta med bacon och champinjoner",
         "Veckans vegetariska: Vegetarisk chili con carne med ris"
       ],
-      "checkedAt": "2026-11-30T08:30:53.160Z",
-      "attemptedAt": "2026-11-30T08:30:53.160Z",
+      "checkedAt": "2026-11-30T22:39:35.290Z",
+      "attemptedAt": "2026-11-30T22:39:35.290Z",
       "weekStart": "2026-11-30",
       "fetchFailed": false,
       "price": {
         "amount": 120,
         "note": "Avhämtning från 105 kr"
       },
-      "priceCheckedAt": "2026-11-30T08:30:53.160Z",
+      "priceCheckedAt": "2026-11-30T22:39:35.290Z",
       "priceFetchFailed": false
     },
     {
@@ -201,15 +202,15 @@
         "Tonfisksallad 120:-",
         "Husets Ceasar sallad 120:-"
       ],
-      "checkedAt": "2026-11-30T08:30:53.160Z",
-      "attemptedAt": "2026-11-30T08:30:53.160Z",
+      "checkedAt": "2026-11-30T22:39:35.290Z",
+      "attemptedAt": "2026-11-30T22:39:35.290Z",
       "weekStart": "2026-11-30",
       "fetchFailed": false,
       "price": {
         "amount": 110,
         "note": "Avhämtning 100 kr"
       },
-      "priceCheckedAt": "2026-11-30T08:30:53.160Z",
+      "priceCheckedAt": "2026-11-30T22:39:35.290Z",
       "priceFetchFailed": false
     },
     {
@@ -240,15 +241,15 @@
       "weekly": [
         "Veckans Vegetariska: Vegetarisk paprikabiff med ljummen potatissallad & tzatziki"
       ],
-      "checkedAt": "2026-11-30T08:30:53.160Z",
-      "attemptedAt": "2026-11-30T08:30:53.160Z",
+      "checkedAt": "2026-11-30T22:39:35.290Z",
+      "attemptedAt": "2026-11-30T22:39:35.290Z",
       "weekStart": "2026-11-30",
       "fetchFailed": false,
       "price": {
         "amount": 130,
         "note": "LHC-medlemmar −25 %"
       },
-      "priceCheckedAt": "2026-11-30T08:30:53.160Z",
+      "priceCheckedAt": "2026-11-30T22:39:35.290Z",
       "priceFetchFailed": false
     },
     {
@@ -275,15 +276,15 @@
         "Veckans Gatuköksklassiker 165:- Dovhjortschorizo från Agetomta med räksallad potatispuré och friterad lök",
         "Veckans Fisk: Laxlasagne med dillsyrad kål och spenatpesto"
       ],
-      "checkedAt": "2026-11-30T08:30:53.160Z",
-      "attemptedAt": "2026-11-30T08:30:53.160Z",
+      "checkedAt": "2026-11-30T22:39:35.290Z",
+      "attemptedAt": "2026-11-30T22:39:35.290Z",
       "weekStart": "2026-11-30",
       "fetchFailed": false,
       "price": {
         "amount": 145,
         "note": "Vissa veckorätter 165 kr"
       },
-      "priceCheckedAt": "2026-11-30T08:30:53.160Z",
+      "priceCheckedAt": "2026-11-30T22:39:35.290Z",
       "priceFetchFailed": false
     }
   ]
