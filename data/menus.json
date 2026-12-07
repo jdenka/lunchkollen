@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T13:50:53.062Z",
+  "checkedAt": "2026-12-07T22:56:17.836Z",
   "menus": [
     {
       "id": "matverkstan",
@@ -28,15 +28,15 @@
         ]
       ],
       "weekly": [],
-      "checkedAt": "2026-12-07T13:50:53.062Z",
-      "attemptedAt": "2026-12-07T13:50:53.062Z",
+      "checkedAt": "2026-12-07T22:56:17.836Z",
+      "attemptedAt": "2026-12-07T22:56:17.836Z",
       "weekStart": "2026-12-07",
       "fetchFailed": false,
       "price": {
         "amount": 115,
         "note": "Pensionär 105 kr"
       },
-      "priceCheckedAt": "2026-12-07T13:50:53.062Z",
+      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
       "priceFetchFailed": false
     },
     {
@@ -65,14 +65,14 @@
         ]
       ],
       "weekly": [],
-      "checkedAt": "2026-12-07T13:50:53.062Z",
-      "attemptedAt": "2026-12-07T13:50:53.062Z",
+      "checkedAt": "2026-12-07T22:56:17.836Z",
+      "attemptedAt": "2026-12-07T22:56:17.836Z",
       "weekStart": "2026-12-07",
       "fetchFailed": false,
       "price": {
         "amount": 120
       },
-      "priceCheckedAt": "2026-12-07T13:50:53.062Z",
+      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
       "priceFetchFailed": false
     },
     {
@@ -112,15 +112,15 @@
         "Pelles Gyrotallrik 159 kr",
         "Kockens lövbiff med pommes och persiljesmör 189 kr"
       ],
-      "checkedAt": "2026-12-07T13:50:53.062Z",
-      "attemptedAt": "2026-12-07T13:50:53.062Z",
+      "checkedAt": "2026-12-07T22:56:17.836Z",
+      "attemptedAt": "2026-12-07T22:56:17.836Z",
       "weekStart": "2026-12-07",
       "fetchFailed": false,
       "price": {
         "amount": 125,
         "note": "Avhämtning 110 kr · senior 115 kr"
       },
-      "priceCheckedAt": "2026-12-07T13:50:53.062Z",
+      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
       "priceFetchFailed": false
     },
     {
@@ -154,15 +154,15 @@
         "Veckans pasta: Pasta carbonara",
         "Veckans vegetariska: Halloumi stroganoff med ris"
       ],
-      "checkedAt": "2026-12-07T13:50:53.062Z",
-      "attemptedAt": "2026-12-07T13:50:53.062Z",
+      "checkedAt": "2026-12-07T22:56:17.836Z",
+      "attemptedAt": "2026-12-07T22:56:17.836Z",
       "weekStart": "2026-12-07",
       "fetchFailed": false,
       "price": {
         "amount": 120,
         "note": "Avhämtning från 105 kr"
       },
-      "priceCheckedAt": "2026-12-07T13:50:53.062Z",
+      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
       "priceFetchFailed": false
     },
     {
@@ -200,15 +200,15 @@
         "Tonfisksallad 120:-",
         "Husets Ceasar sallad 120:-"
       ],
-      "checkedAt": "2026-12-07T13:50:53.062Z",
-      "attemptedAt": "2026-12-07T13:50:53.062Z",
+      "checkedAt": "2026-12-07T22:56:17.836Z",
+      "attemptedAt": "2026-12-07T22:56:17.836Z",
       "weekStart": "2026-12-07",
       "fetchFailed": false,
       "price": {
         "amount": 110,
         "note": "Avhämtning 100 kr"
       },
-      "priceCheckedAt": "2026-12-07T13:50:53.062Z",
+      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
       "priceFetchFailed": false
     },
     {
@@ -239,15 +239,15 @@
       "weekly": [
         "Veckans Vegetariska: Halloumistroganoff serveras med jasminris"
       ],
-      "checkedAt": "2026-12-07T13:50:53.062Z",
-      "attemptedAt": "2026-12-07T13:50:53.062Z",
+      "checkedAt": "2026-12-07T22:56:17.836Z",
+      "attemptedAt": "2026-12-07T22:56:17.836Z",
       "weekStart": "2026-12-07",
       "fetchFailed": false,
       "price": {
         "amount": 130,
         "note": "LHC-medlemmar −25 %"
       },
-      "priceCheckedAt": "2026-12-07T13:50:53.062Z",
+      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
       "priceFetchFailed": false
     },
     {
@@ -274,14 +274,14 @@
         "Veckans Kackel : Pankokyckling med nudlar och röd curry",
         "Veckans Julburgare: Laxburgare serveras med gubbröra och slungad potatis"
       ],
-      "checkedAt": "2026-12-07T13:50:53.062Z",
-      "attemptedAt": "2026-12-07T13:50:53.062Z",
+      "checkedAt": "2026-12-07T22:56:17.836Z",
+      "attemptedAt": "2026-12-07T22:56:17.836Z",
       "weekStart": "2026-12-07",
       "fetchFailed": false,
       "price": {
         "amount": 145
       },
-      "priceCheckedAt": "2026-12-07T13:50:53.062Z",
+      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
       "priceFetchFailed": false
     }
   ]
