@@ -1,287 +1,287 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T22:56:17.836Z",
+  "checkedAt": "2026-12-14T09:59:27.970Z",
   "menus": [
     {
       "id": "matverkstan",
-      "week": 50,
+      "week": 51,
       "days": [
         [
-          "Mustig mexikansk gryta med svarta bönor serveras med ris & gräddfil - GF",
-          "Helstekt kotlettrad serveras med rostad potatis och krämig pepparsås - GF & LF"
+          "Tikka masala på oumph serveras med ris - GF & LF",
+          "Kycklingspett serveras med ris & jordnötssås - GF & LF (ursprungsområde Sverige)"
         ],
         [
-          "Blomkål & söt potatisgryta serveras med bulgur - LF",
-          "Raggmunk serveras med stekfläsk & rårörda lingon -  (ursprungsområde Sverige)"
+          "Linsgryta med grön curry serveras med ris - GF & LF",
+          "Chilimarinerad fläskkotlett serveras med med rostad potatis och äppelsås - GF & LF (ursprungsområde EU)"
         ],
         [
-          "Thailändsk röd currygryta med kokosmjölk, grönsaker och tofu serveras med ris - GF & LF",
-          "Thailändsk kycklinggryta med röd curry & kokosmjölk serveras med ris - GF & LF (ursprungsområde Sverige)"
+          "Fetaostpaj med soltorkad tomat",
+          "Ugnsbakad fisk toppad med skaldjur serveras med kokt potatis & pepparrotssås - GF & LF (ursprungsområde Nordatlanten)"
         ],
         [
-          "Rödbetsbiffar serveras med potatisgratäng & stekta haricots verts - GF",
-          "Helstekt fläskfilé serveras med potatisgratäng, rödvinssås & stekta haricots verts - GF & LF (ursprungsområde EU)"
+          "Vegetarisk vårrullar serveras med ris & sweet chili - LF",
+          "Pulled chicken serveras med ris, pitabröd & mangosås - LF (ursprungsområde Sverige)"
         ],
         [
-          "Tacogryta med bönor serveras med tortillachips & gräddfil - GF",
-          "Klassisk wallenbergare serveras med potatismos, skirat smör,\nrårörda lingon & ärtor - GF & LF (ursprungsområde EU)"
+          "Vegobullar serveras med ris & tomatsås - GF & LF",
+          "Lasagne serveras med fetaostkräm  (ursprungsområde Polen)"
         ]
       ],
       "weekly": [],
-      "checkedAt": "2026-12-07T22:56:17.836Z",
-      "attemptedAt": "2026-12-07T22:56:17.836Z",
-      "weekStart": "2026-12-07",
+      "checkedAt": "2026-12-14T09:59:27.970Z",
+      "attemptedAt": "2026-12-14T09:59:27.970Z",
+      "weekStart": "2026-12-14",
       "fetchFailed": false,
       "price": {
         "amount": 115,
         "note": "Pensionär 105 kr"
       },
-      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
+      "priceCheckedAt": "2026-12-14T09:59:27.970Z",
       "priceFetchFailed": false
     },
     {
       "id": "mickes",
-      "week": 50,
+      "week": 51,
       "days": [
         [
-          "Wallenbergare med potatismos",
-          "Kycklingfilé med gräddsås"
+          "Kålpudding med lingon",
+          "Kycklingfilegryta med ris"
         ],
         [
-          "Stekt fläsk med löksås",
-          "Sprödbakad torsk med remouladesås"
+          "Rödspätta med remouladsås",
+          "Fläskfilé med gräddsås"
         ],
         [
-          "Pannbiff med lök",
-          "Pepparotkött med potatis"
+          "Lever med gräddsås och lingon",
+          "Pannbiff med lök"
         ],
         [
-          "Ärtsoppa och pannkaka",
-          "Köttfärslimpa med pressgurka"
+          "Spagetti med köttfärssås",
+          "Kryddjärpar med pressgurka"
         ],
         [
-          "Falukorv med senapssås",
-          "Helstekt fläskfilé med potatisgratäng o bearnaisesås"
+          "Sweitzare med kantarellsås",
+          "Kalops med rödbetor"
         ]
       ],
       "weekly": [],
-      "checkedAt": "2026-12-07T22:56:17.836Z",
-      "attemptedAt": "2026-12-07T22:56:17.836Z",
-      "weekStart": "2026-12-07",
+      "checkedAt": "2026-12-14T09:59:27.970Z",
+      "attemptedAt": "2026-12-14T09:59:27.970Z",
+      "weekStart": "2026-12-14",
       "fetchFailed": false,
       "price": {
         "amount": 120
       },
-      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
+      "priceCheckedAt": "2026-12-14T09:59:27.970Z",
       "priceFetchFailed": false
     },
     {
       "id": "rejmes",
-      "week": 50,
+      "week": 51,
       "days": [
         [
-          "Frasig fiskfilé med citronmajonnäs och gröna ärtor",
-          "Husets köttbullar med potatispuré, gräddsås och lingon",
-          "Vegetariskt: Rostad blomkål med örtbulgur, fetaostkräm och rostade frön"
+          "Stekt panerad spätta med skarpsås",
+          "Örtbakad kycklingfilé med dragonsås",
+          "Vegetariskt: Krämig svamprisotto med timjan, lagrad ost och pumpafrön"
         ],
         [
-          "Pasta Carbonara",
-          "Frasig fiskfilé med citronmajonnäs och gröna ärtor",
-          "Vegetariskt: Rostad blomkål med örtbulgur, fetaostkräm och rostade frön"
+          "Klassisk raggmunk med stekt fläsk och lingon",
+          "Stekt panerad spätta med skarpsås",
+          "Vegetariskt: Krämig svamprisotto med timjan, lagrad ost och pumpafrön"
         ],
         [
-          "Helstekt fläskytterfilé med mustig pepparsås och rostad potatis",
-          "Kökets fiskgratäng med tomat och purjolök",
-          "Vegetariskt: Rostad blomkål med örtbulgur, fetaostkräm och rostade frön"
+          "Julig skinkstek med krämig skånsk potatis och morötter",
+          "Pocherad fisk med ägg- och persiljesås",
+          "Vegetariskt: Krämig svamprisotto med timjan, lagrad ost och pumpafrön"
         ],
         [
-          "Ärtsoppa samt nygräddade pannkakor med lättvispad grädde och sylt",
-          "Pannbiff med gräddsky och persiljestekt potatis",
-          "Vegetariskt: Rostad blomkål med örtbulgur, fetaostkräm och rostade frön"
+          "Mustig köttfärssoppa samt äppelpaj med vaniljsås",
+          "Husets köttfärslimpa med gräddsås och lingon",
+          "Vegetariskt: Krämig svamprisotto med timjan, lagrad ost och pumpafrön"
         ],
         [
-          "Stekt panerad kycklingfilé med bearnaisesås och rostad potatis",
-          "Vegetariskt: Rostad blomkål med örtbulgur, fetaostkräm och rostade frön"
+          "Husets schnitzel med persiljesmör, rödvinssky och ugnsrostad potatis",
+          "Vegetariskt: Krämig svamprisotto med timjan, lagrad ost och pumpafrön"
         ]
       ],
       "weekly": [
         "Hela veckan: Bakad potatis med skagen alt. kyckling- och curryröra",
-        "Caesarsallad med räkor",
-        "Krämig kycklingpasta med soltorkade tomater, spenat och parmesan 129:-",
+        "Pastasallad med kyckling, pesto, tomat och mozzarella",
+        "Pasta Alfredeo med kyckling, parmesan och svartpeppar 129:-",
         "Fish and Chips 159 kr",
         "Pelles Gyrotallrik 159 kr",
         "Kockens lövbiff med pommes och persiljesmör 189 kr"
       ],
-      "checkedAt": "2026-12-07T22:56:17.836Z",
-      "attemptedAt": "2026-12-07T22:56:17.836Z",
-      "weekStart": "2026-12-07",
+      "checkedAt": "2026-12-14T09:59:27.970Z",
+      "attemptedAt": "2026-12-14T09:59:27.970Z",
+      "weekStart": "2026-12-14",
       "fetchFailed": false,
       "price": {
         "amount": 125,
         "note": "Avhämtning 110 kr · senior 115 kr"
       },
-      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
+      "priceCheckedAt": "2026-12-14T09:59:27.970Z",
       "priceFetchFailed": false
     },
     {
       "id": "ganymeden",
-      "week": 50,
+      "week": 51,
       "days": [
         [
-          "Klassisk mosbricka (frukostkorv, potatismos, gurkmajonnäs och rostad lök)",
-          "Stekt panerad spätta med tartarsås"
+          "Stekt falukorv med stuvade makaroner",
+          "Stekt panerad spätta med dillmajonnäs"
         ],
         [
           "Raggmunk eller bruna bönor med fläsk",
           "Stekt fläsk med löksås",
-          "Kebabgryta med vitlökssås och ris"
+          "Pastagratäng med kyckling, chili och basilika"
         ],
         [
-          "Kycklingfilé med tzatziki och klyftpotatis",
-          "Rotmos med fläskkorv"
+          "Småvarmt (Janssons frestelse, köttbullar, prinskorv, rödbetssallad och sill)",
+          "Kycklingfilé med chiliaioli och rostad potatis"
         ],
         [
-          "Pannbiff med lök, skysås och lingon",
+          "Pannbiff med pepparsås och lingon",
           "Ärtsoppa med pannkakor, sylt och grädde",
-          "Korvstroganoff med ris"
+          "Stekt panerad kummel med stuvad spenat"
         ],
         [
-          "Benfri kotlett med grönpepparsås och råstekt potatis",
-          "Fiskgratäng med dill och räkor"
+          "Fläsknoisette med rödvinssås och potatisgratäng",
+          "Ugnsbakad sej med vitvinssås"
         ]
       ],
       "weekly": [
-        "Veckans pasta: Pasta carbonara",
-        "Veckans vegetariska: Halloumi stroganoff med ris"
+        "Veckans pasta: Krämig pasta med salami, svartpeppar och purjolök",
+        "Veckans vegetariska: Quorngryta med curry, ananas och ris"
       ],
-      "checkedAt": "2026-12-07T22:56:17.836Z",
-      "attemptedAt": "2026-12-07T22:56:17.836Z",
-      "weekStart": "2026-12-07",
+      "checkedAt": "2026-12-14T09:59:27.970Z",
+      "attemptedAt": "2026-12-14T09:59:27.970Z",
+      "weekStart": "2026-12-14",
       "fetchFailed": false,
       "price": {
         "amount": 120,
         "note": "Avhämtning från 105 kr"
       },
-      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
+      "priceCheckedAt": "2026-12-14T09:59:27.970Z",
       "priceFetchFailed": false
     },
     {
       "id": "kockduon",
-      "week": 50,
+      "week": 51,
       "days": [
         [
-          "Kryddig skinkstek med gräddsås",
-          "Fiskrullader med hummersås"
+          "Gräddstuvad pyttipanna med stekt ägg",
+          "Panerad torsk med dillsås"
         ],
         [
           "Raggmunk med stekt fläsk & lingonsylt",
           "Stekt fläsk med löksås",
-          "Chili Con Carne med Nachichips"
+          "Pasta gratäng med köttfärs och cheddarost"
         ],
         [
-          "Karré med barbecuesås",
-          "Stilla havsspätta med remouladsås"
+          "Grillad kycklingklubba med rostade grönsaker",
+          "Stekt strömming med potatismos, brynt smör"
         ],
         [
-          "Parmesankycklingfilé med gräddig svampsås",
+          "Nötstek med gräddsås",
           "Ärtsoppa & pannkaka med sylt & grädde"
         ],
         [
-          "Schnitzel med bearnaisesås/rödvinssås",
-          "Pankopanerad fiskfilé med romsås",
+          "Fläskfilé black and white",
+          "Dillpanerad fiskfilé med kall citronsås",
           "Fredagar bjuder vi på dessert"
         ]
       ],
       "weekly": [
-        "Veckans pasta: Tortellini med spenat & laxsås",
+        "Veckans pasta: Pasta Alfredo med kycklingfilé",
         "Veckans sallader: Grekisk sallad 120:-",
         "Ost & skinksallad 120:-",
         "Kycklingsallad 120:-",
         "Tonfisksallad 120:-",
         "Husets Ceasar sallad 120:-"
       ],
-      "checkedAt": "2026-12-07T22:56:17.836Z",
-      "attemptedAt": "2026-12-07T22:56:17.836Z",
-      "weekStart": "2026-12-07",
+      "checkedAt": "2026-12-14T09:59:27.970Z",
+      "attemptedAt": "2026-12-14T09:59:27.970Z",
+      "weekStart": "2026-12-14",
       "fetchFailed": false,
       "price": {
         "amount": 110,
         "note": "Avhämtning 100 kr"
       },
-      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
+      "priceCheckedAt": "2026-12-14T09:59:27.970Z",
       "priceFetchFailed": false
     },
     {
       "id": "lhc",
-      "week": 50,
+      "week": 51,
       "days": [
         [
-          "Chorizo med stuvad kål, rostad potatis, rostad lök & senap",
-          "Bakad sej med kokosmjölk, ris, rostad paprika & pak choi"
+          "Wokad fläsksida med jasminris, paprika, ingefära, söt sojasås och cashewnötter",
+          "Pankopanerad kummel (G) med remoulad, potatis & haricotsverts"
         ],
         [
           "Raggmunk med stekt fläsk & lingon",
-          "Bakad sej med kokosmjölk, ris, rostad paprika & pak choi"
+          "Pankopanerad kummel (G) med remoulad, potatis & haricotsverts"
         ],
         [
-          "Pannbiff med gräddsås, lingon, pressgurka & potatismos",
-          "Bouillabaisse tomat- och saffranssås, räkor, fänkål samt aioli"
+          "Dragonstekt fläskkotlett med svartpepparsky, palsternacka samt potatispuré",
+          "Bakad sej med grädde, tomat, purjolök & potatis"
         ],
         [
-          "Fläskkarrégryta med grädde, palsternacka, morot & potatispuré",
-          "Ärtsoppa med pannkaka (G), sylt och grädde"
+          "Pepparsaute med fläskkarré, pepparsås, rostade rotfrukter samt potatispuré",
+          "Rostad morotssoppa med varmrökt fläsk pannkakor, sylt & grädde"
         ],
         [
-          "Fläskschnitzel (G) med rostad potatis, rödvinssky, chilibearnaise & gröna bönor",
-          "Bouillabaisse tomat- och saffranssås, räkor, fänkål samt aioli"
+          "Fläskschnitzel (G) med rosminsrostade rotfrukter, rödvinssås & bearnaise",
+          "Bakad sej med grädde, tomat, purjolök & potatis"
         ]
       ],
       "weekly": [
-        "Veckans Vegetariska: Halloumistroganoff serveras med jasminris"
+        "Veckans Vegetariska: Cannelloni (G,L) med tomatsallad, solrosfrön, parmesan"
       ],
-      "checkedAt": "2026-12-07T22:56:17.836Z",
-      "attemptedAt": "2026-12-07T22:56:17.836Z",
-      "weekStart": "2026-12-07",
+      "checkedAt": "2026-12-14T09:59:27.970Z",
+      "attemptedAt": "2026-12-14T09:59:27.970Z",
+      "weekStart": "2026-12-14",
       "fetchFailed": false,
       "price": {
         "amount": 130,
         "note": "LHC-medlemmar −25 %"
       },
-      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
+      "priceCheckedAt": "2026-12-14T09:59:27.970Z",
       "priceFetchFailed": false
     },
     {
       "id": "matkultur",
-      "week": 50,
+      "week": 51,
       "days": [
         [
-          "Lasagne med ruccolacreme och soltorkad tomat"
+          "Falukorv ala Rydberg"
         ],
         [
-          "Ost och baconkorv på vildsvin med stompad potatis samt gurksallad"
+          "Pannbiff med soltorkad tomat och ost serveras med tomatgräddsås och rostad potatis"
         ],
         [
-          "Pannbiff med ölkokt lök och senapsgrädde samt stekt potatis"
+          "Grillad karré med kryddsmör och ugnsbakade grönsaker samt rödvinssky"
         ],
         [
-          "Halstrad karré med grönpepparsås och rostade rotfrukter"
+          "Coq au vin med potatis pure och rostad brysselkål"
         ],
         [
           "Stängt pga julbordsbokningar"
         ]
       ],
       "weekly": [
-        "Veckans Kackel : Pankokyckling med nudlar och röd curry",
-        "Veckans Julburgare: Laxburgare serveras med gubbröra och slungad potatis"
+        "Veckans Jaktlycka: Älgisterband med potatispuré och kindasallad samt äppelsky",
+        "Veckans Fisk: Tomatiserad fiskgryta med saffransaioli"
       ],
-      "checkedAt": "2026-12-07T22:56:17.836Z",
-      "attemptedAt": "2026-12-07T22:56:17.836Z",
-      "weekStart": "2026-12-07",
+      "checkedAt": "2026-12-14T09:59:27.970Z",
+      "attemptedAt": "2026-12-14T09:59:27.970Z",
+      "weekStart": "2026-12-14",
       "fetchFailed": false,
       "price": {
         "amount": 145
       },
-      "priceCheckedAt": "2026-12-07T22:56:17.836Z",
+      "priceCheckedAt": "2026-12-14T09:59:27.970Z",
       "priceFetchFailed": false
     }
   ]
